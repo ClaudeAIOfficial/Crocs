@@ -19,3 +19,7 @@ A responsive, dependency-free one-page meme website with:
 ## Deploy on Vercel
 
 Drag this folder into a new Vercel project or upload the ZIP. No build command is needed because this is a static site.
+
+
+## Main artwork
+The uploaded Robinhood Croc market image is stored at `assets/croc-market.png` and is used for the hero, brand mark, favicon, and social preview metadata.
