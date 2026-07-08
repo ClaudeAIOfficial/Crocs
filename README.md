@@ -13,7 +13,7 @@ A responsive, dependency-free one-page meme website with:
 
 1. Open `index.html`.
 2. Replace every `PASTE_CONTRACT_ADDRESS_HERE` with the real contract address.
-3. Replace the X and Telegram links near the bottom.
+3. The X button is linked to https://x.com/thecrocshood.
 4. Change `$CROC`, `HOOD CROC`, supply, or copy to your final project details.
 
 ## Deploy on Vercel
