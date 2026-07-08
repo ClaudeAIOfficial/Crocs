@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#050807" />
+  <meta name="description" content="Hood Croc — the smoothest meme on Robinhood." />
+  <title>Hood Croc — The Smoothest Meme on Robinhood</title>
+  <link rel="icon" href="assets/hood-croc.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="marketCanvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Hood Croc home">
+        <span class="brand-mark"><img src="assets/hood-croc.png" alt="" /></span>
+        <span>HOOD CROC</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#how-to-buy">How to buy</a>
+      </div>
+      <a class="button button-small" href="#how-to-buy">JOIN THE RUN</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span> LIVE ON ROBINHOOD</div>
+        <h1>THE MARKET<br />NEEDS <span class="glitch" data-text="MORE CROC">MORE CROC</span></h1>
+        <p class="hero-sub">One shoe. One chart. Infinite comfort. <strong>$CROC</strong> is the Robinhood meme built to walk through volatility.</p>
+        <div class="hero-actions">
+          <a class="button" href="#how-to-buy">BUY $CROC</a>
+          <button class="button button-ghost" id="copyCa" type="button" data-ca="PASTE_CONTRACT_ADDRESS_HERE">
+            <span class="button-label">COPY CONTRACT</span>
+          </button>
+        </div>
+        <div class="micro-stats" aria-label="Project statistics">
+          <div><span class="stat-number" data-count="100">0</span><small>% COMFORT</small></div>
+          <div><span class="stat-number" data-count="0">0</span><small>% TAX</small></div>
+          <div><span class="stat-number" data-count="1">0</span><small>PAIR OF CROCS</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Hood Croc mascot">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="price-card price-card-a"><span>COMFORT</span><b>+420.69%</b></div>
+        <div class="price-card price-card-b"><span>VIBES</span><b>BULLISH</b></div>
+        <div class="mascot-glow"></div>
+        <img class="mascot" src="assets/hood-croc.png" alt="Black Croc shoe glowing Robinhood green in front of an upward market chart" />
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Scrolling project slogans">
+      <div class="ticker-track">
+        <span>WALK THE CHART</span><i>◆</i><span>STAY COMFY</span><i>◆</i><span>BUILT FOR THE HOOD</span><i>◆</i><span>NO LACES, NO LIMITS</span><i>◆</i>
+        <span>WALK THE CHART</span><i>◆</i><span>STAY COMFY</span><i>◆</i><span>BUILT FOR THE HOOD</span><i>◆</i><span>NO LACES, NO LIMITS</span><i>◆</i>
+      </div>
+    </div>
+
+    <section class="section shell" id="about">
+      <div class="section-kicker reveal">01 / THE LORE</div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <h2>ROBINHOOD GOT A NEW PAIR.</h2>
+          <p>While everyone else chases the next complicated narrative, Hood Croc keeps it simple: comfort, community and a chart that refuses to wear normal shoes.</p>
+          <p>This is a meme-first community project. No promises, no fake utility — just a recognizable mascot and a clean identity people can rally behind.</p>
+        </div>
+        <div class="quote-card reveal">
+          <div class="quote-mark">“</div>
+          <p>THE MOST COMFORTABLE WAY TO GO FULL PORT.</p>
+          <span>— THE HOOD CROC MANIFESTO</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="tokenomics">
+      <div class="section-kicker reveal">02 / TOKENOMICS</div>
+      <h2 class="center-title reveal">CLEAN. SIMPLE. COMFY.</h2>
+      <div class="cards">
+        <article class="info-card reveal">
+          <div class="card-icon">01</div>
+          <h3>1B SUPPLY</h3>
+          <p>A round supply made for a meme that wants to travel far.</p>
+        </article>
+        <article class="info-card reveal">
+          <div class="card-icon">00</div>
+          <h3>0% TAX</h3>
+          <p>No hidden fees inside the shoe. What you see is what you get.</p>
+        </article>
+        <article class="info-card reveal">
+          <div class="card-icon">∞</div>
+          <h3>100% MEME</h3>
+          <p>No roadmap theatre. The community is the roadmap.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell how" id="how-to-buy">
+      <div class="section-kicker reveal">03 / HOW TO BUY</div>
+      <div class="how-wrap">
+        <div class="how-copy reveal">
+          <h2>STEP INTO<br />THE HOOD.</h2>
+          <p>Replace the placeholder links and contract address before launch. The buttons are already wired for a clean one-page flow.</p>
+          <div class="contract-box">
+            <code id="contractText">PASTE_CONTRACT_ADDRESS_HERE</code>
+            <button id="copyCaBottom" type="button">COPY</button>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span>1</span><div><h3>FUND YOUR WALLET</h3><p>Add the asset you need to trade on Robinhood.</p></div></li>
+          <li class="reveal"><span>2</span><div><h3>FIND $CROC</h3><p>Use the verified contract address from this website.</p></div></li>
+          <li class="reveal"><span>3</span><div><h3>WALK THE CHART</h3><p>Join the community and wear the meme proudly.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta shell reveal">
+      <div>
+        <span>READY TO GET COMFORTABLE?</span>
+        <h2>JOIN THE CROC RUN.</h2>
+      </div>
+      <div class="cta-actions">
+        <a class="button" href="https://x.com/" target="_blank" rel="noreferrer">FOLLOW ON X</a>
+        <a class="button button-ghost" href="https://t.me/" target="_blank" rel="noreferrer">TELEGRAM</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <a class="brand" href="#top"><span class="brand-mark"><img src="assets/hood-croc.png" alt="" /></span><span>HOOD CROC</span></a>
+    <p>$CROC is a meme token. Nothing on this website is financial advice.</p>
+    <span>© <span id="year"></span> HOOD CROC</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">CONTRACT COPIED</div>
+  <script src="script.js"></script>
+</body>
+</html>
